@@ -29,3 +29,8 @@ Gözlem:
 | Base Model          | -               | %17.07  | 8/41            |
 | Deep_instruction    | step-846         | %24.39  | 10/41           |
 | Diverse_instruction | step-400         | %29.27  | 12/41           |
+
+
+
+![1](https://github.com/user-attachments/assets/1a6f58e1-f91f-434e-a479-9ae15bd478ef)
+
