@@ -32,5 +32,4 @@ Gözlem:
 
 
 
-![1](https://github.com/user-attachments/assets/1a6f58e1-f91f-434e-a479-9ae15bd478ef)
 
