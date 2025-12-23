@@ -1,0 +1,179 @@
+{
+  "timestamp": "2025-12-22T11:09:41.676313",
+  "config": {
+    "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "livecodebench_version": "release_v5",
+    "date_range": "2408-2502",
+    "platform": "atcoder",
+    "difficulty": "easy",
+    "model_types": [
+      "deep_instruction"
+    ],
+    "steps": null,
+    "num_problems": 50
+  },
+  "results": [
+    {
+      "model_name": "deep_instruction_checkpoint-step-100-epoch-0",
+      "model_type": "deep_instruction",
+      "checkpoint_path": "models/deep_instruction/checkpoints/checkpoint-step-100-epoch-0",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 50,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 50,
+        "passed": 15,
+        "failed": 35,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3
+      },
+      "pass_at_1": 0.3,
+      "detailed_log": "results/livecodebench/detailed/deep_instruction_checkpoint-step-100-epoch-0_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "deep_instruction_checkpoint-step-200-epoch-0",
+      "model_type": "deep_instruction",
+      "checkpoint_path": "models/deep_instruction/checkpoints/checkpoint-step-200-epoch-0",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 50,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 50,
+        "passed": 15,
+        "failed": 35,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3
+      },
+      "pass_at_1": 0.3,
+      "detailed_log": "results/livecodebench/detailed/deep_instruction_checkpoint-step-200-epoch-0_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "deep_instruction_checkpoint-step-300-epoch-1",
+      "model_type": "deep_instruction",
+      "checkpoint_path": "models/deep_instruction/checkpoints/checkpoint-step-300-epoch-1",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 50,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 50,
+        "passed": 15,
+        "failed": 35,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3
+      },
+      "pass_at_1": 0.3,
+      "detailed_log": "results/livecodebench/detailed/deep_instruction_checkpoint-step-300-epoch-1_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "deep_instruction_checkpoint-step-400-epoch-1",
+      "model_type": "deep_instruction",
+      "checkpoint_path": "models/deep_instruction/checkpoints/checkpoint-step-400-epoch-1",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 50,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 50,
+        "passed": 15,
+        "failed": 35,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3
+      },
+      "pass_at_1": 0.3,
+      "detailed_log": "results/livecodebench/detailed/deep_instruction_checkpoint-step-400-epoch-1_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "deep_instruction_checkpoint-step-500-epoch-1",
+      "model_type": "deep_instruction",
+      "checkpoint_path": "models/deep_instruction/checkpoints/checkpoint-step-500-epoch-1",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 50,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 50,
+        "passed": 15,
+        "failed": 35,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3
+      },
+      "pass_at_1": 0.3,
+      "detailed_log": "results/livecodebench/detailed/deep_instruction_checkpoint-step-500-epoch-1_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "deep_instruction_checkpoint-step-600-epoch-2",
+      "model_type": "deep_instruction",
+      "checkpoint_path": "models/deep_instruction/checkpoints/checkpoint-step-600-epoch-2",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 50,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 50,
+        "passed": 15,
+        "failed": 35,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3
+      },
+      "pass_at_1": 0.3,
+      "detailed_log": "results/livecodebench/detailed/deep_instruction_checkpoint-step-600-epoch-2_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "deep_instruction_checkpoint-step-700-epoch-2",
+      "model_type": "deep_instruction",
+      "checkpoint_path": "models/deep_instruction/checkpoints/checkpoint-step-700-epoch-2",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 50,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 50,
+        "passed": 15,
+        "failed": 35,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3
+      },
+      "pass_at_1": 0.3,
+      "detailed_log": "results/livecodebench/detailed/deep_instruction_checkpoint-step-700-epoch-2_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "deep_instruction_checkpoint-step-800-epoch-2",
+      "model_type": "deep_instruction",
+      "checkpoint_path": "models/deep_instruction/checkpoints/checkpoint-step-800-epoch-2",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 50,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 50,
+        "passed": 15,
+        "failed": 35,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3
+      },
+      "pass_at_1": 0.3,
+      "detailed_log": "results/livecodebench/detailed/deep_instruction_checkpoint-step-800-epoch-2_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "deep_instruction_checkpoint-step-846-epoch-3",
+      "model_type": "deep_instruction",
+      "checkpoint_path": "models/deep_instruction/checkpoints/checkpoint-step-846-epoch-3",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 50,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 50,
+        "passed": 15,
+        "failed": 35,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3
+      },
+      "pass_at_1": 0.3,
+      "detailed_log": "results/livecodebench/detailed/deep_instruction_checkpoint-step-846-epoch-3_2408-2502_atcoder.jsonl"
+    }
+  ]
+}

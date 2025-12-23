@@ -1,0 +1,179 @@
+{
+  "timestamp": "2025-12-22T11:09:41.676313",
+  "config": {
+    "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "livecodebench_version": "release_v5",
+    "date_range": "2408-2502",
+    "platform": "atcoder",
+    "difficulty": "easy",
+    "model_types": [
+      "diverse_instruction"
+    ],
+    "steps": null,
+    "num_problems": 41
+  },
+  "results": [
+    {
+      "model_name": "diverse_instruction_checkpoint-step-100-epoch-0",
+      "model_type": "diverse_instruction",
+      "checkpoint_path": "models/diverse_instruction/checkpoints/checkpoint-step-100-epoch-0",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 41,
+      "timestamp": "2025-12-22T08:39:08.608251",
+      "stats": {
+        "total": 41,
+        "passed": 11,
+        "failed": 30,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.2682926829268293
+      },
+      "pass_at_1": 0.2682926829268293,
+      "detailed_log": "results/livecodebench/detailed/diverse_instruction_checkpoint-step-100-epoch-0_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "diverse_instruction_checkpoint-step-200-epoch-0",
+      "model_type": "diverse_instruction",
+      "checkpoint_path": "models/diverse_instruction/checkpoints/checkpoint-step-200-epoch-0",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 41,
+      "timestamp": "2025-12-22T09:11:20.967155",
+      "stats": {
+        "total": 41,
+        "passed": 10,
+        "failed": 31,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.24390243902439024
+      },
+      "pass_at_1": 0.24390243902439024,
+      "detailed_log": "results/livecodebench/detailed/diverse_instruction_checkpoint-step-200-epoch-0_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "diverse_instruction_checkpoint-step-300-epoch-1",
+      "model_type": "diverse_instruction",
+      "checkpoint_path": "models/diverse_instruction/checkpoints/checkpoint-step-300-epoch-1",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 41,
+      "timestamp": "2025-12-22T09:33:32.735887",
+      "stats": {
+        "total": 41,
+        "passed": 14,
+        "failed": 27,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.34146341463414637
+      },
+      "pass_at_1": 0.34146341463414637,
+      "detailed_log": "results/livecodebench/detailed/diverse_instruction_checkpoint-step-300-epoch-1_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "diverse_instruction_checkpoint-step-400-epoch-1",
+      "model_type": "diverse_instruction",
+      "checkpoint_path": "models/diverse_instruction/checkpoints/checkpoint-step-400-epoch-1",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 41,
+      "timestamp": "2025-12-22T09:43:53.278370",
+      "stats": {
+        "total": 41,
+        "passed": 14,
+        "failed": 27,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.34146341463414637
+      },
+      "pass_at_1": 0.34146341463414637,
+      "detailed_log": "results/livecodebench/detailed/diverse_instruction_checkpoint-step-400-epoch-1_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "diverse_instruction_checkpoint-step-500-epoch-1",
+      "model_type": "diverse_instruction",
+      "checkpoint_path": "models/diverse_instruction/checkpoints/checkpoint-step-500-epoch-1",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 41,
+      "timestamp": "2025-12-22T09:55:21.857015",
+      "stats": {
+        "total": 41,
+        "passed": 13,
+        "failed": 28,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.3170731707317073
+      },
+      "pass_at_1": 0.3170731707317073,
+      "detailed_log": "results/livecodebench/detailed/diverse_instruction_checkpoint-step-500-epoch-1_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "diverse_instruction_checkpoint-step-600-epoch-2",
+      "model_type": "diverse_instruction",
+      "checkpoint_path": "models/diverse_instruction/checkpoints/checkpoint-step-600-epoch-2",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 41,
+      "timestamp": "2025-12-22T10:16:15.490086",
+      "stats": {
+        "total": 41,
+        "passed": 14,
+        "failed": 27,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.34146341463414637
+      },
+      "pass_at_1": 0.34146341463414637,
+      "detailed_log": "results/livecodebench/detailed/diverse_instruction_checkpoint-step-600-epoch-2_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "diverse_instruction_checkpoint-step-700-epoch-2",
+      "model_type": "diverse_instruction",
+      "checkpoint_path": "models/diverse_instruction/checkpoints/checkpoint-step-700-epoch-2",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 41,
+      "timestamp": "2025-12-22T10:41:17.402822",
+      "stats": {
+        "total": 41,
+        "passed": 14,
+        "failed": 27,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.34146341463414637
+      },
+      "pass_at_1": 0.34146341463414637,
+      "detailed_log": "results/livecodebench/detailed/diverse_instruction_checkpoint-step-700-epoch-2_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "diverse_instruction_checkpoint-step-800-epoch-2",
+      "model_type": "diverse_instruction",
+      "checkpoint_path": "models/diverse_instruction/checkpoints/checkpoint-step-800-epoch-2",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 41,
+      "timestamp": "2025-12-22T10:56:11.540317",
+      "stats": {
+        "total": 41,
+        "passed": 14,
+        "failed": 27,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.34146341463414637
+      },
+      "pass_at_1": 0.34146341463414637,
+      "detailed_log": "results/livecodebench/detailed/diverse_instruction_checkpoint-step-800-epoch-2_2408-2502_atcoder.jsonl"
+    },
+    {
+      "model_name": "diverse_instruction_checkpoint-step-846-epoch-3",
+      "model_type": "diverse_instruction",
+      "checkpoint_path": "models/diverse_instruction/checkpoints/checkpoint-step-846-epoch-3",
+      "difficulty": "2408-2502_atcoder",
+      "num_problems": 41,
+      "timestamp": "2025-12-22T11:09:41.675595",
+      "stats": {
+        "total": 41,
+        "passed": 14,
+        "failed": 27,
+        "error": 0,
+        "no_tests": 0,
+        "pass_at_1": 0.34146341463414637
+      },
+      "pass_at_1": 0.34146341463414637,
+      "detailed_log": "results/livecodebench/detailed/diverse_instruction_checkpoint-step-846-epoch-3_2408-2502_atcoder.jsonl"
+    }
+  ]
+}
